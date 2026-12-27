@@ -34,6 +34,7 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md).
 * [Garlic Pasta](https://github.com/obfuscurity/food-recipes/blob/master/entrees/GarlicPasta.md)
 * [Thai Red Curry Chicken](https://github.com/obfuscurity/food-recipes/blob/master/entrees/ThaiRedCurryChicken.md)
 * [Fish Tacos](https://github.com/obfuscurity/food-recipes/blob/master/entrees/FishTacos.md)
+* [Ultimate Honeybaked Ham](https://github.com/obfuscurity/food-recipes/blob/master/entrees/UltimateHoneybakedHam.md)
 
 ## Sides
 
