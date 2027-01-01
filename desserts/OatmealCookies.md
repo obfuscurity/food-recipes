@@ -22,4 +22,4 @@ Cream together sugar and Crisco, then add eggs, 1 at a time. Combine
 flour, baking soda, cinnamon, and salt. Add raisins and rolled oats.
 Mix and roll on a lightly-floured board, turning often. Cut into 1/4
 inch squares. Sprinkle some extra sugar on top if desired. Bake at 375
-degrees Fahrenheight for 15 minutes.
+degrees Fahrenheit for 15 minutes.
